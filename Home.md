@@ -112,7 +112,7 @@ module.exports = {
 
 ```json
 {
-  "editor.fontSize": 18,
+  "editor.fontSize": 16,
   "editor.tabSize": 2,
   "window.zoomLevel": 1.0,
   "files.eol": "\n",
@@ -121,6 +121,7 @@ module.exports = {
   },
   "git.enableSmartCommit": true,
   // "workbench.colorTheme": "Default Light+",
+  "typescript.updateImportsOnFileMove.enabled": "always",
   "javascript.updateImportsOnFileMove.enabled": "always",
   "explorer.confirmDelete": false,
   "explorer.confirmDragAndDrop": false,
